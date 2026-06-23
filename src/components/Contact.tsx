@@ -24,7 +24,7 @@ export default function Contact() {
           ↗ GitHub
         </a>
         <a
-          href="#"
+          href="https://www.linkedin.com/in/keshav-kaushik-00422026b/"
           target="_blank"
           rel="noopener noreferrer"
           className="font-mono text-[13px] font-medium px-6 py-3 rounded-md border border-border text-text-dim hover:text-text hover:border-text-faint transition-colors"
@@ -32,7 +32,7 @@ export default function Contact() {
           ↗ LinkedIn
         </a>
         <a
-          href="#"
+          href="https://leetcode.com/u/Keshav_Kaushik13/"
           target="_blank"
           rel="noopener noreferrer"
           className="font-mono text-[13px] font-medium px-6 py-3 rounded-md border border-border text-text-dim hover:text-text hover:border-text-faint transition-colors"

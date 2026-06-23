@@ -24,8 +24,8 @@ const projects: Project[] = [
       "Wired up Supabase Realtime for live seat-map updates across 180-seat aircraft layouts, with Zustand + partialize for selective localStorage persistence.",
     ],
     stack: ["Next.js 14", "Supabase", "PostgreSQL", "Zustand", "TypeScript", "Zod", "Tailwind CSS"],
-    github: "https://github.com/KeshavKaushik13",
-    demo: "#",
+    github: "https://github.com/KeshavKaushik13/flight-management-app",
+    demo: "https://flight-management-app-boardpass.vercel.app/",
   },
   {
     title: "Prescripto",
@@ -42,8 +42,8 @@ const projects: Project[] = [
       "Deployed a split architecture — Express backend on Render, two separate React frontends on Vercel — with environment-based configuration per service.",
     ],
     stack: ["React.js", "Node.js", "Express", "MongoDB", "Mongoose", "JWT", "Cloudinary"],
-    github: "https://github.com/KeshavKaushik13",
-    demo: "#",
+    github: "https://github.com/KeshavKaushik13/prescripto-full-stack",
+    demo: "https://prescripto-full-stack-nu.vercel.app/",
   },
   {
     title: "DocuMind",
